@@ -7,3 +7,6 @@ If I had the AP keypad, I will mainly use it for Polar aligning with PoleMaster 
 And here's my solution:
 
 * I have built a simple hand controller for my Mach1GTO. Its purpose is not to replace the AP keypad because it does not initialize the CP4, have any star database or goto capability etc. My goal is to just move the mount for calibrating the mount to a star and be compatible with PoleMaster.
+
+# Build
+The hand controller is based around an [Arduino Pro Micro 3.3V/8 MHz](https://www.sparkfun.com/products/12587)
