@@ -17,3 +17,22 @@ I have a written an [assembly manual](https://github.com/cytan299/ap_hand_contro
 # How to use
 I have also written a [user manual](https://github.com/cytan299/ap_hand_controller/tree/master/user_manual) that goes through all the options available in the hand controller.
 
+# Bugs and Suggestions
+
+You can submit bugs and suggestions via the [issues tab](https://github.com/cytan299/ap_hand_controller/issues).
+
+# Copyright
+All the software, documentation, hardware that I have written is copyright 2018 C.Y. Tan.
+
+All software is released under GPLv3
+
+All documentation is released under:
+* Creative Commons Attribution-ShareAlike 3.0 Unported License
+* GNU Free Documentation License, Version 1.3
+* Creative Commons Attribution-ShareAlike 4.0 International License
+
+All hardware is released under CERN Hardware Open License v1.2
+
+
+ 
+
